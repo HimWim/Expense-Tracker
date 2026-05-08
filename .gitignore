@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+
+# SQLite database
+expenses.db
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Application specific
+exports/
